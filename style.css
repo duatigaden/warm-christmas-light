@@ -8,7 +8,14 @@ html,body{height:100%;margin:0;font-family:'Cinzel',serif;background:#04101a;col
 a{color:var(--muted);text-decoration:none}
 
 /* Aurora background */
-.aurora-bg{position:fixed;inset:0;background:url('assets/images/aurora.jpg') center/cover no-repeat fixed;filter:contrast(1.02) saturate(1.05);z-index:0}
+.aurora-bg {
+  position: fixed;
+  inset: 0;
+  background: url('assets/images/aurora.webp') center/cover no-repeat fixed;
+  filter: contrast(1.02) saturate(1.05);
+  z-index: 0;
+}
+
 
 /* top string lights */
 .top-lights{position:fixed;top:12px;left:0;right:0;display:flex;justify-content:center;gap:10px;z-index:8;pointer-events:none}
