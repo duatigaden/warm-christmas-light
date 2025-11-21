@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Warm Christmas Light — untuk Sayang</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- AUDIO -->
+  <audio id="musicAmbient" src="assets/music/ambient.mp3" loop></audio>
+  <audio id="musicHoly" src="assets/music/o_holy_night_beach_mix.mp3" loop></audio>
+  <audio id="sfxCandle" src="assets/music/sfx_candle.mp3"></audio>
+  <audio id="sfxLetter" src="assets/music/sfx_letter.mp3"></audio>
+
+  <!-- Background aurora -->
+  <div class="aurora-bg" aria-hidden="true"></div>
+
+  <!-- top lights -->
+  <div class="top-lights" aria-hidden="true">
+    <span class="bulb red"></span>
+    <span class="bulb gold"></span>
+    <span class="bulb green"></span>
+    <span class="bulb red"></span>
+    <span class="bulb gold"></span>
+    <span class="bulb green"></span>
+  </div>
+
+  <!-- glow overlay -->
+  <div class="page-glow" aria-hidden="true"></div>
+
+  <!-- snow & stickers containers -->
+  <div id="snowLayer" aria-hidden="true"></div>
+  <div id="stickerLayer" aria-hidden="true"></div>
+
+  <!-- header -->
+  <header class="site-header">
+    <h1>Selamat Natal Sayangkuu Cintakuuu Gummushkuu 🎄</h1>
+    <p class="intro-text">
+      May all the Christmas joy bless you. I lovee youu sayanggkuu. <br>
+      Jadi website sederhana ini ada beberapa fitur — boleh di-klik tombol-tombolnya yaa sayangggkuu. <br>
+      <strong>Merry Christmas Luvvv</strong>
+    </p>
+    <a class="link-ucapan" href="love-message.html">Click here, My Love I made something special for you 🎄❤️</a>
+  </header>
+
+  <!-- main -->
+  <main class="main-content">
+    <div class="controls">
+      <button id="btnCandle" class="btn primary">🕯️ Lilin</button>
+      <button id="btnTree" class="btn">🎄 Pohon</button>
+      <button id="btnLetter" class="btn">💌 Surat</button>
+      <button id="btnMute" class="btn mute">🔈 Mute</button>
+    </div>
+
+    <section class="display-area">
+      <div id="cardCandle" class="card hide" aria-hidden="true">
+        <img src="assets/images/candle.jpg" alt="Candle" />
+      </div>
+      <div id="cardTree" class="card hide" aria-hidden="true">
+        <img src="assets/images/tree.png" alt="Tree" />
+      </div>
+    </section>
+
+    <!-- letter popup (PDF) -->
+    <div id="letterPopup" class="letter-popup hidden" role="dialog" aria-modal="true">
+      <div class="letter-inner">
+        <button id="closeLetter" class="close-btn" aria-label="Tutup surat">✖ Tutup</button>
+        <iframe id="pdfFrame" src="assets/images/surat.pdf"></iframe>
+      </div>
+    </div>
+
+    <!-- slideshow (single center image) -->
+    <section class="slideshow-section">
+      <div class="slideshow">
+        <button class="sl-prev" aria-label="Previous">◀</button>
+        <div class="slide-window">
+          <img id="slideImg" src="assets/images/gallery1.jpg" alt="Galeri">
+        </div>
+        <button class="sl-next" aria-label="Next">▶</button>
+      </div>
+      <div class="slide-caption">Kenangan kita — slide otomatis / swipe</div>
+    </section>
+  </main>
+
+  <!-- toast -->
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
