@@ -81,3 +81,21 @@ a{color:var(--muted);text-decoration:none}
   .slide-window{height:260px}
   .card{width:86%}
 }
+
+
+.spotify-section{
+  max-width:720px;
+  margin:24px auto;
+  padding:14px;
+  border-radius:14px;
+  background:rgba(255,255,255,0.06);
+  backdrop-filter:blur(6px);
+  box-shadow:0 10px 30px rgba(0,0,0,0.35);
+}
+
+.spotify-note{
+  margin-bottom:10px;
+  font-size:0.95rem;
+  color:rgba(255,255,255,0.9);
+  text-align:center;
+}

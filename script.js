@@ -29,7 +29,12 @@ const slides = [
   'assets/images/gallery3.jpg',
   'assets/images/gallery4.jpg',
   'assets/images/gallery5.jpg',
-  'assets/images/gallery6.jpg'
+  'assets/images/gallery6.jpg',
+  'assets/images/gallery7.jpg',
+  'assets/images/gallery8.jpg',
+  'assets/images/gallery9.jpg',
+  'assets/images/gallery10.jpg',
+  'assets/images/gallery11.jpg'
 ];
 let slideIndex = 0;
 let slideTimer = null;
@@ -214,3 +219,4 @@ setInterval(createStickerRandom, 650);
 
 // helpful console log
 window.addEventListener('load', ()=> console.info('Warm Christmas Light ready (final update). Ensure media files are in assets/images and assets/music.'));
+
